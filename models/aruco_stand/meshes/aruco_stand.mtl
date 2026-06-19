@@ -1,0 +1,23 @@
+# Blender 5.1.1 MTL File: 'aruco_stand.blend'
+# www.blender.org
+
+newmtl arruco
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd aruco.png
+
+newmtl wood
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd oriented_strand_board_2k/textures/oriented_strand_board_diff_2k.png
+map_Bump -bm 5.500000 oriented_strand_board_2k/textures/oriented_strand_board_nor_dx_2k.png
